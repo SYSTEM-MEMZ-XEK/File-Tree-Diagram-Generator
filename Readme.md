@@ -2,7 +2,7 @@
 
 一个功能强大的PyQt5应用程序，用于生成文件系统的树状图表示，并根据文本描述的树状图创建实际的文件和目录结构。
 
-![Python](https://img.shields.io/badge/Python-3.6%2B-blue.svg)
+![Python](https://img.shields.io/badge/Python-3.13%2B-blue.svg)
 ![PyQt5](https://img.shields.io/badge/PyQt5-5.15%2B-green.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
@@ -99,10 +99,7 @@ python file_tree_generator.py
 3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
 4. 推送到分支 (`git push origin feature/AmazingFeature`)
 5. 打开Pull Request
-
-## 许可证
-
-本项目采用MIT许可证 - 查看 [LICENSE](LICENSE) 文件了解详情
 ---
+
 
 ### 如果您觉得这个项目有用，请给它一个⭐星标支持！
